@@ -1,55 +1,25 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cátedra de Latín - ISP4</title>
-  <style>
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background: #f0f2f5;
-      color: #333;
-      max-width: 600px;
-      margin: 4rem auto;
-      padding: 1rem;
-    }
-    .card {
-      background: white;
-      padding: 2rem;
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-    }
-    h1 { color: #111; font-size: 1.6rem; margin-bottom: 0.5rem; text-align: center; }
-    p { color: #666; text-align: center; margin-bottom: 2rem; }
-    .menu-list { list-style: none; padding: 0; }
-    .menu-list li { margin-bottom: 1rem; }
-    .menu-link {
-      display: block;
-      padding: 1rem;
-      background: #1976d2;
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 8px;
-      text-align: center;
-      transition: background 0.2s;
-    }
-    .menu-link:hover { background: #1565c0; }
-  </style>
-</head>
-<body>
-
-  <div class="card">
-    <h1>🏛️ Latín</h1>
-    <p>ISP N.º 4 «Ángel Cárcano» • Recursos digitales de práctica</p>
-    
-    <ul class="menu-list">
-      <li>
-        <a class="menu-link" href="sust1.html">Práctica: 1.ª declinación ➔</a>
-      </li>
-      <a class="menu-link" href="sust2.html">Práctica: casos, 1.ª y 2.ª declinación ➔</a>
-      </ul>
-  </div>
-
-</body>
+<!doctype html>
+<html lang="es-AR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Latín · Recursos para estudiantes</title>
+<style>
+body{background:#f8f6ee;color:#163f3c;font:17px/1.55 system-ui,sans-serif;max-width:680px;margin:clamp(2rem,10vh,7rem) auto;padding:0 22px}
+h1,h2{font:bold 3rem Georgia,serif;margin:0}h2{font-size:2rem}p{margin:.5rem 0 1.25rem}
+article{border-block:1px solid #c6cebf;padding:2rem 0;margin:2rem 0 1rem}
+a{display:inline-block;background:#136358;color:white;padding:.7rem 1.2rem;border-radius:10px;font-weight:650;text-decoration:none}
+a:hover{background:#163f3c}a:focus-visible{outline:3px solid #993f27;outline-offset:4px}
+footer{font-size:.9rem}
+</style>
+<main>
+<h1>Latín</h1>
+<p>Recursos para estudiar latín.</p>
+<article>
+  <h2>Declina!</h2>
+  <p>Practicá los casos del latín clásico en tandas de 5, 10 o 20 ejercicios.</p>
+  <a href="declina/index.html">Abrir Declina!</a>
+</article>
+</main>
+<footer>Daniel Mazzucchi</footer>
+<script>if(location.protocol!=='file:')document.querySelector('a').href='declina/'</script>
 </html>
